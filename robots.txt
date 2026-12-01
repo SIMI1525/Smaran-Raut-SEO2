@@ -2,10 +2,13 @@
 User-agent: *
 Allow: /
 
-# Prevent crawl budget waste on internal script assets, search queries and temp files
+# Prevent crawl budget waste on internal endpoints, utility pages, query parameters, and Cloudflare edge paths
+Disallow: /api/
+Disallow: /cdn-cgi/
 Disallow: /tmp/
+Disallow: /verify.html
 Disallow: /*?*sort=*
 Disallow: /*?*filter=*
 
-# Sitemap index declaration
+# Sitemap declaration
 Sitemap: https://smaranraut.com.np/sitemap.xml
