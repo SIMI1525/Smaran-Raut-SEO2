@@ -57,7 +57,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../images/android-chrome-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/styles.css?v=2026_v3">
+  <link rel="stylesheet" href="../css/styles.css?v=2026_v4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -243,42 +243,44 @@
   </div>
 
   <main id="main-content">
-    <section class="hero-section" style="padding: 2.5rem 0 2rem;">
+    <section class="hero-section" style="padding: 1.75rem 0 1.5rem;">
       <div class="container container-narrow">
-        <div class="breadcrumbs" style="color: #94A3B8; margin-bottom: 1rem;">
+        <div class="breadcrumbs" style="color: #94A3B8; margin-bottom: 0.75rem;">
           <a href="../index.html" style="color: #CBD5E1;">Home</a> <span class="sep">/</span> <span>Client Work Examples</span>
         </div>
-        <h1 class="hero-title">Client Case Studies &amp; Search Results</h1>
-        <div class="direct-answer-box">
-          <div class="box-label">Verified Client Project</div>
-          <p>
-            Explore real website development and search optimization work built to help Nepali businesses present their products clearly, load reliably on mobile and desktop, and make it easier for customers to find them online.
-          </p>
-        </div>
+        <h1 class="hero-title" style="margin-bottom: 0.75rem;">Client Case Studies &amp; Search Results</h1>
+        <p style="color: #CBD5E1; font-size: 1rem; line-height: 1.6; margin: 0;">
+          Selected website development and search optimization projects built for Nepali businesses.
+        </p>
       </div>
     </section>
 
-    <section class="page-content-section" style="padding: 2.5rem 0 2.75rem;">
+    <section class="page-content-section" style="padding: 2rem 0 2.5rem;">
       <div class="container">
-        <div class="cards-grid-2">
+        <div class="case-studies-grid">
           <!-- Verified Case Study: Baba Cosmetics -->
-          <article class="service-card" style="border-top: 4px solid var(--accent-teal);">
-            <div>
-              <div style="margin-bottom: 1.25rem; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-subtle); background: var(--bg-light);">
-                <a href="https://baba-cosmetics.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Baba Cosmetics live website">
-                  <img src="../images/case-study-baba-cosmetics.jpg" alt="Baba Cosmetics wholesale and retail cosmetics website homepage in Itahari, Nepal" width="1200" height="750" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top;">
-                </a>
+          <article class="case-study-card">
+            <a href="https://baba-cosmetics.vercel.app/" target="_blank" rel="noopener noreferrer" class="case-study-thumb" aria-label="Visit Baba Cosmetics live website">
+              <img src="../images/case-study-baba-cosmetics.jpg" alt="Baba Cosmetics wholesale and retail cosmetics website homepage in Itahari, Nepal" width="1200" height="750" loading="lazy">
+            </a>
+            <div class="case-study-body">
+              <div class="case-study-services">Website Development &amp; SEO</div>
+              <h2 class="case-study-title">Baba Cosmetics</h2>
+              <p class="case-study-desc">
+                Baba Cosmetics is a wholesale and retail cosmetics store in Itahari serving individual shoppers, salons, and retail shops across Koshi Province. Built a responsive multi-page website organized around product categories, wholesale ordering, and buying guides, paired with clean page structure, schema markup, and local search optimization so customers can easily find their store and products on Google.
+              </p>
+              <div class="case-study-footer">
+                <span style="color: var(--text-muted); font-size: 0.82rem;">Itahari, Nepal</span>
+                <a href="https://baba-cosmetics.vercel.app/" target="_blank" rel="noopener noreferrer" class="case-study-link">Visit Live Website &rarr;</a>
               </div>
-              <span class="badge badge-teal" style="margin-bottom: 0.75rem;">Website Development &amp; SEO &middot; Itahari</span>
-              <h2 style="font-size: 1.35rem; color: var(--primary-dark); margin: 0 0 0.75rem 0;">Baba Cosmetics &mdash; Wholesale &amp; Retail Cosmetics Website</h2>
-              <p><strong>About the Business:</strong> Baba Cosmetics is a wholesale and retail cosmetics store at Janta Galli, Itahari-6, Sunsari, supplying authentic makeup, skincare, hair care, fragrance, body care, and beauty tools to everyday shoppers, salons, pharmacies, and retail shops across Koshi Province.</p>
-              <p><strong>Website Development &amp; Experience:</strong> Built a clean, mobile-friendly multi-page website organized around clear sections for Wholesale Supply, Retail Shopping, seven product categories, and practical cosmetic buying guides, with direct WhatsApp and wholesale order paths.</p>
-              <p><strong>SEO Implementation:</strong> Structured the site with descriptive page titles, meta descriptions, clean headings, canonical URLs, <code>robots.txt</code>, an XML sitemap covering 61 pages, and <code>WholesaleStore</code> structured data so search engines can understand and index the store and product categories clearly. Built with our <a href="../services/seo-optimized-web-development/index.html">SEO-optimized website development</a> and <a href="../services/local-seo-itahari/index.html">local search setup</a> approach.</p>
-            </div>
-            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
-              <a href="https://baba-cosmetics.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Live Website &rarr;</a>
             </div>
           </article>
+
+          <!-- Subtle Placeholder for Future Case Studies -->
+          <div class="case-study-placeholder" aria-label="Upcoming case study placeholder">
+            <div class="case-study-placeholder-title">More Projects Coming Soon</div>
+            <p class="case-study-placeholder-text">Additional website development and SEO case studies will be added here as client projects are completed.</p>
+          </div>
         </div>
 
         <div style="background: var(--primary-dark); color: #FFFFFF; padding: 2.5rem; border-radius: var(--radius-lg); text-align: center; margin-top: 3.5rem;">
